@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sonidos/mover.wav</file>
+        <file>sonidos/invalido.wav</file>
+        <file>sonidos/sugerencia.wav</file>
+        <file>sonidos/nuevo.wav</file>
+        <file>sonidos/victoria.wav</file>
+    </qresource>
+</RCC>
