@@ -1,0 +1,103 @@
+=====================================================
+  PUZZLE DESLIZANTE (Qt)
+  Proyecto de Estructuras de Programacion
+=====================================================
+
+Este repositorio contiene:
+
+  - Puzzle/   -> Carpeta con el programa ejecutable listo para usar
+                 (incluye todas las librerias que necesita).
+  - Codigo/   -> Carpeta con el codigo fuente del proyecto.
+  - Avances/  -> Carpeta con los avances del proyecto.
+
+-----------------------------------------------------
+REQUISITOS
+-----------------------------------------------------
+  - Computadora con Windows de 64 bits (Windows 10 u 11).
+  - No hace falta instalar Qt, MinGW ni ningun otro programa.
+
+
+-----------------------------------------------------
+PASO 1: DESCARGAR EL PROYECTO
+-----------------------------------------------------
+Opcion A - Descargar todo el repositorio:
+
+  1. Abre la pagina del repositorio en GitHub.
+  2. Pulsa el boton verde "Code".
+  3. Elige "Download ZIP".
+  4. Se descargara un archivo .zip a tu carpeta de Descargas.
+
+Opcion B - Descargar solo el ejecutable (si existe en "Releases"):
+
+  1. En la pagina del repositorio, busca "Releases" en la columna
+     de la derecha.
+  2. Entra a la ultima version.
+  3. En "Assets" descarga el archivo Proyecto.zip.
+
+
+-----------------------------------------------------
+PASO 2: EXTRAER EL ZIP  (IMPORTANTE)
+-----------------------------------------------------
+  1. Ve a la carpeta donde se descargo el .zip.
+  2. Haz clic derecho sobre el archivo .zip.
+  3. Elige "Extraer todo..." y luego pulsa "Extraer".
+
+  IMPORTANTE: NO ejecutes el programa desde dentro del .zip.
+  Si lo haces, no encontrara sus librerias y no abrira.
+  Siempre extrae primero.
+
+
+-----------------------------------------------------
+PASO 3: EJECUTAR EL PROGRAMA
+-----------------------------------------------------
+  1. Entra a la carpeta extraida (Puzzle o Proyecto).
+  2. Busca el archivo "PuzzleDeslizanteQt.exe".
+  3. Haz doble clic sobre el para abrirlo.
+
+  NO muevas el .exe fuera de su carpeta ni borres las carpetas
+  y archivos .dll que lo acompanan (generic, iconengines,
+  imageformats, platforms, styles, tls, Qt6...dll, etc.).
+  El programa los necesita para funcionar.
+
+
+-----------------------------------------------------
+SI WINDOWS MUESTRA UNA ADVERTENCIA
+-----------------------------------------------------
+Puede aparecer el mensaje "Windows protegio su PC" porque el
+programa no esta firmado digitalmente. Es normal en proyectos
+de estudiantes. Para continuar:
+
+  1. Pulsa "Mas informacion".
+  2. Pulsa "Ejecutar de todos modos".
+
+
+-----------------------------------------------------
+SOLUCION DE PROBLEMAS
+-----------------------------------------------------
+  - Dice que falta una .dll:
+      Probablemente no extrajiste el .zip o moviste el .exe.
+      Extrae todo de nuevo y abre el .exe desde su carpeta.
+
+  - El programa no abre:
+      Verifica que tu Windows sea de 64 bits.
+
+  - El antivirus lo bloquea:
+      Agrega la carpeta del programa como excepcion o ejecutalo
+      con "Ejecutar de todos modos".
+
+
+-----------------------------------------------------
+PARA VER EL CODIGO FUENTE
+-----------------------------------------------------
+  1. Entra a la carpeta "Codigo" del repositorio.
+  2. Abre los archivos con Qt Creator, Visual Studio Code o
+     cualquier editor de texto.
+  3. Para compilarlo necesitas Qt 6 con el compilador MinGW.
+
+
+-----------------------------------------------------
+AUTORES
+-----------------------------------------------------
+  (Escribe aqui los nombres del equipo, materia y fecha)
+
+=====================================================
